@@ -1,6 +1,6 @@
 Welcome to the WalleLibrary wiki!
 - JitPack学习和运用
-
+https://jitpack.io/#moz1q1/WalleLibrary/master
 ```
        allprojects {
 		repositories {
